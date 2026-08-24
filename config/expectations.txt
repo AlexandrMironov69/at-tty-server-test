@@ -1,0 +1,8 @@
+# Базовый набор тестовых команд.
+# Формат: шаблон=ответ
+
+AT=OK
+ATE[1,0]=OK
+ATI=Manufacturer: Example\r\nModel: AT TTY Server\r\nRevision: 1.0\r\nOK
+AT+COPS*=+COPS: 0,0,"TestOperator",7\r\nOK
+AT+CPIN*=+CPIN: READY\r\nOK
